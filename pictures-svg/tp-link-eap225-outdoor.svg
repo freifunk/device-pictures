@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 474 3752" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;">
+  <defs><clipPath id="body-clip"><path d="M24,1756H148V1782.9Q237,1765.1 326,1782.9V1756H450V3688Q450,3694 442,3695Q237,3761 32,3695Q24,3694 24,3688Z"/></clipPath></defs>
+  <g id="antenna-left">
+    <path d="M46,52.8C58,40.8 86,24 120,24Q126,24 126,30V856C126,1016 148,1176 148,1336V1660H24V1336C24,1176 46,1016 46,856Z" fill="rgb(235,236,233)"/>
+    <path d="M46,52.8V856C46,1016 24,1176 24,1336V1660H36V1336C36,1176 58,1016 58,856V42.8Z" fill="rgb(223,224,221)"/>
+    <path d="M126,30V856C126,1016 148,1176 148,1336V1660H136V1336C136,1176 114,1016 114,856V30Z" fill="rgb(223,224,221)"/>
+    <path d="M46,52.8C58,40.8 86,24 120,24Q126,24 126,30V856C126,1016 148,1176 148,1336V1660H24V1336C24,1176 46,1016 46,856Z" fill="none" stroke="black" stroke-width="2"/>
+    <path d="M24,1526H148" stroke="rgb(150,150,148)" stroke-width="1.2"/>
+    <rect x="28" y="1660" width="116" height="14" fill="rgb(170,170,168)" stroke="black" stroke-width="1.2"/>
+    <rect x="20" y="1674" width="132" height="60" rx="4" fill="rgb(235,236,233)" stroke="black" stroke-width="2"/>
+    <path d="M32,1678V1730M44,1678V1730M56,1678V1730M68,1678V1730M80,1678V1730M92,1678V1730M104,1678V1730M116,1678V1730M128,1678V1730M140,1678V1730" stroke="rgb(150,150,148)" stroke-width="1.2"/>
+    <rect x="28" y="1734" width="116" height="22" fill="rgb(170,170,168)" stroke="black" stroke-width="1.2"/>
+  </g>
+  <g transform="matrix(-1 0 0 1 474 0)">
+  <g id="antenna-right">
+    <path d="M46,52.8C58,40.8 86,24 120,24Q126,24 126,30V856C126,1016 148,1176 148,1336V1660H24V1336C24,1176 46,1016 46,856Z" fill="rgb(235,236,233)"/>
+    <path d="M46,52.8V856C46,1016 24,1176 24,1336V1660H36V1336C36,1176 58,1016 58,856V42.8Z" fill="rgb(223,224,221)"/>
+    <path d="M126,30V856C126,1016 148,1176 148,1336V1660H136V1336C136,1176 114,1016 114,856V30Z" fill="rgb(223,224,221)"/>
+    <path d="M46,52.8C58,40.8 86,24 120,24Q126,24 126,30V856C126,1016 148,1176 148,1336V1660H24V1336C24,1176 46,1016 46,856Z" fill="none" stroke="black" stroke-width="2"/>
+    <path d="M24,1526H148" stroke="rgb(150,150,148)" stroke-width="1.2"/>
+    <rect x="28" y="1660" width="116" height="14" fill="rgb(170,170,168)" stroke="black" stroke-width="1.2"/>
+    <rect x="20" y="1674" width="132" height="60" rx="4" fill="rgb(235,236,233)" stroke="black" stroke-width="2"/>
+    <path d="M32,1678V1730M44,1678V1730M56,1678V1730M68,1678V1730M80,1678V1730M92,1678V1730M104,1678V1730M116,1678V1730M128,1678V1730M140,1678V1730" stroke="rgb(150,150,148)" stroke-width="1.2"/>
+    <rect x="28" y="1734" width="116" height="22" fill="rgb(170,170,168)" stroke="black" stroke-width="1.2"/>
+  </g>
+  </g>
+  <path d="M24,1756H148V1782.9Q237,1765.1 326,1782.9V1756H450V3688Q450,3694 442,3695Q237,3761 32,3695Q24,3694 24,3688Z" fill="rgb(235,236,233)"/>
+  <g clip-path="url(#body-clip)">
+    <path d="M24,3206Q237,3318 450,3206V3688H24Z" fill="rgb(228,229,226)"/>
+    <path d="M24,3328Q237,3388 450,3328V3416Q237,3496 24,3416Z" fill="rgb(235,236,233)" stroke="rgb(150,150,148)" stroke-width="1.2"/>
+    <rect x="24" y="1746" width="28" height="2000" fill="rgb(223,224,221)"/>
+    <rect x="422" y="1746" width="28" height="2000" fill="rgb(223,224,221)"/>
+  </g>
+  <path d="M24,3206Q237,3318 450,3206" fill="none" stroke="black" stroke-width="1.2"/>
+  <path d="M148,1782.9Q96,1793.4 44,1816M326,1782.9Q378,1793.4 430,1816" fill="none" stroke="rgb(150,150,148)" stroke-width="1.2"/>
+  <path d="M24,1756H148V1782.9Q237,1765.1 326,1782.9V1756H450V3688Q450,3694 442,3695Q237,3761 32,3695Q24,3694 24,3688Z" fill="none" stroke="black" stroke-width="2"/>
+</svg>
