@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 545 2297.9" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;">
+  <rect x="108.2" y="911.9" width="66" height="72" rx="3" fill="rgb(226,226,226)" stroke="black" stroke-width="2"/>
+  <rect x="107.8" y="983.9" width="67" height="42" rx="2" fill="rgb(170,170,170)" stroke="black" stroke-width="2"/>
+  <path d="M117.2,987.9V1021.9M125.2,987.9V1021.9M133.2,987.9V1021.9M141.2,987.9V1021.9M149.2,987.9V1021.9M157.2,987.9V1021.9M165.2,987.9V1021.9" stroke="rgb(140,140,140)" stroke-width="1.5"/>
+  <rect x="111.8" y="1025.9" width="59" height="9" fill="rgb(140,140,140)" stroke="black" stroke-width="2"/>
+  <path d="M87.4,37.8Q87.4,12 113.3,12H169.2Q195.1,12 195.1,37.8V903.3Q195.1,911.9 186.5,911.9H96Q87.4,911.9 87.4,903.3Z" fill="rgb(244,244,244)"/>
+  <path d="M182.2,14Q195.1,14 195.1,37.8V903.3Q195.1,911.9 182.2,911.9Z" fill="rgb(228,228,228)"/>
+  <path d="M87.4,37.8Q87.4,12 113.3,12H169.2Q195.1,12 195.1,37.8V903.3Q195.1,911.9 186.5,911.9H96Q87.4,911.9 87.4,903.3Z" fill="none" stroke="black" stroke-width="2.5"/>
+  <rect x="370.8" y="911.9" width="66" height="72" rx="3" fill="rgb(226,226,226)" stroke="black" stroke-width="2"/>
+  <rect x="370.2" y="983.9" width="67" height="42" rx="2" fill="rgb(170,170,170)" stroke="black" stroke-width="2"/>
+  <path d="M379.8,987.9V1021.9M387.8,987.9V1021.9M395.8,987.9V1021.9M403.8,987.9V1021.9M411.8,987.9V1021.9M419.8,987.9V1021.9M427.8,987.9V1021.9" stroke="rgb(140,140,140)" stroke-width="1.5"/>
+  <rect x="374.2" y="1025.9" width="59" height="9" fill="rgb(140,140,140)" stroke="black" stroke-width="2"/>
+  <path d="M349.9,37.8Q349.9,12 375.8,12H431.7Q457.6,12 457.6,37.8V903.3Q457.6,911.9 449,911.9H358.5Q349.9,911.9 349.9,903.3Z" fill="rgb(244,244,244)"/>
+  <path d="M444.7,14Q457.6,14 457.6,37.8V903.3Q457.6,911.9 444.7,911.9Z" fill="rgb(228,228,228)"/>
+  <path d="M349.9,37.8Q349.9,12 375.8,12H431.7Q457.6,12 457.6,37.8V903.3Q457.6,911.9 449,911.9H358.5Q349.9,911.9 349.9,903.3Z" fill="none" stroke="black" stroke-width="2.5"/>
+  <rect x="12" y="1034.9" width="521" height="1251" rx="4" fill="rgb(240,240,240)" stroke="black" stroke-width="2.5"/>
+  <rect x="23" y="2032.9" width="499" height="250" rx="6" fill="none" stroke="rgb(150,150,150)" stroke-width="1.5"/>
+</svg>
