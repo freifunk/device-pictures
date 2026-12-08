@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 664 664" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;">
+  <path d="M75,12H589C637,12 652,27 652,75V589C652,637 637,652 589,652H75C27,652 12,637 12,589V75C12,27 27,12 75,12Z" fill="rgb(196,202,233)" stroke="black" stroke-width="3"/>
+  <circle cx="279.5" cy="572.5" r="6.5" fill="rgb(25,25,30)"/>
+  <circle cx="384.5" cy="572.5" r="6.5" fill="rgb(25,25,30)"/>
+  <path d="M272.1,605.2A11.5,11.5 0 1 0 286.9,605.2M279.5,601V613.5M384.5,602L394.5,605V614.5L384.5,624L374.5,614.5V605Z" fill="none" stroke="rgb(250,250,252)" stroke-width="4"/>
+</svg>
