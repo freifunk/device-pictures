@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 239.77 277.14" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;">
+<defs><linearGradient id="w"><stop stop-color="#f8f8f8"/><stop offset="1" stop-color="#dee0e0"/></linearGradient><linearGradient id="s"><stop stop-color="#fcfcfc"/><stop offset="1" stop-color="#dee0e0"/></linearGradient><linearGradient id="b" x2="0" y2="1"><stop stop-color="#f4f5f5"/><stop offset="1" stop-color="#e2e4e4"/></linearGradient><path id="p" d="M20.54,136.77H219.23A11.06 11.06 0 0 1 230.28,147.83V255.02A12.64 12.64 0 0 1 217.65,267.66H22.12A12.64 12.64 0 0 1 9.48,255.02V147.83A11.06 11.06 0 0 1 20.54,136.77Z"/><path id="a" d="M35.47,10.71A2.02 2.02 0 0 1 39.52,10.71L39.52,39.66L40.22,39.66L41.37,67.98L41.37,132.13L41.37,144.67L33.63,144.67L33.63,132.13L33.63,67.98L34.77,39.66L35.47,39.66Z"/></defs>
+<g stroke="black" stroke-width="2.15"><use href="#a"/><use href="#a" x="164.77"/><use href="#p"/></g>
+<use href="#a" fill="url(#w)"/>
+<use href="#a" x="164.77" fill="url(#w)"/>
+<g id="d"><path d="M33.63,132.13H41.37V136.77H33.63Z" fill="url(#s)"/><path d="M33.63,68.69H41.37M33.63,70.45H41.37M33.63,112.09H41.37M34.92,132.13V136.77M36.21,132.13V136.77M37.5,132.13V136.77M38.79,132.13V136.77M40.08,132.13V136.77" stroke="#bec1c2" stroke-width="1.11"/><rect x="34.9" y="104.75" width="5.19" height="6" rx="0.47" fill="#787c7e"/></g>
+<use href="#d" x="164.77"/>
+<use href="#p" fill="url(#b)"/>
+<circle cx="119.88" cy="253" r="3.16" fill="#1e242a"/>
+</svg>

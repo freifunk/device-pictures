@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="-197.95 -197.95 395.9 395.9" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;">
+<defs><linearGradient id="b" x2="0" y2="1"><stop stop-color="#f6f7f7"/><stop offset="1" stop-color="#d4d6d6"/></linearGradient><linearGradient id="g" x2="0" y2="1"><stop stop-color="#c4c7c7"/><stop offset="1" stop-color="#e0e2e2"/></linearGradient><linearGradient id="f" x2="0" y2="1"><stop stop-color="#f6f7f7"/><stop offset="1" stop-color="#e8eaea"/></linearGradient><radialGradient id="l"><stop offset=".2" stop-color="#beff78"/><stop offset="1" stop-color="#50d700"/></radialGradient><path id="s" d="M-34.28,-154.61A158.36 158.36 0 0 1 34.28,-154.61L33.31,-150.27A153.92 153.92 0 0 0 -33.31,-150.27Z"/></defs>
+<circle r="196.06"/>
+<circle r="194.99" fill="url(#b)"/>
+<circle r="167.24" fill="#e8eaea"/>
+<circle r="163.54" fill="url(#g)"/>
+<g fill="#b0b4b5"><use href="#s" transform="rotate(22.5)"/><use href="#s" transform="rotate(67.5)"/><use href="#s" transform="rotate(112.5)"/><use href="#s" transform="rotate(157.5)"/><use href="#s" transform="rotate(202.5)"/><use href="#s" transform="rotate(247.5)"/><use href="#s" transform="rotate(292.5)"/><use href="#s" transform="rotate(337.5)"/></g>
+<circle r="153.92" fill="url(#f)"/>
+<circle cy="130.24" r="4.25" fill="url(#l)"/>
+<circle cx="33.3" cy="129.87" r="1.85" fill="#282c2e"/>
+</svg>
