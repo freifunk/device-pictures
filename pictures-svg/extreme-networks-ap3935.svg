@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 237.2 237.2">
+<defs><radialGradient id="g" gradientUnits="userSpaceOnUse" cx="118.6" cy="118.6" r="135.5"><stop offset="0" stop-color="#f6f6f6"/><stop offset=".5" stop-color="#f6f6f6"/><stop offset="1" stop-color="#f0f0f0"/></radialGradient><path id="o" d="m233.6 118.6c0 38.18-8.52 85.15-19.18 95.82-10.67 10.66-57.64 19.18-95.82 19.18-38.18 0-85.15-8.52-95.82-19.18-10.66-10.67-19.18-57.64-19.18-95.82 0-38.18 8.52-85.15 19.18-95.82 10.67-10.66 57.64-19.18 95.82-19.18 38.18 0 85.15 8.52 95.82 19.18 10.66 10.67 19.18 57.64 19.18 95.82z"/><clipPath id="c"><use href="#o"/></clipPath><filter id="s" x="-.2" y="-.2" width="1.4" height="1.4"><feGaussianBlur stdDeviation="5.5"/></filter><radialGradient id="lg"><stop stop-color="#4cc968"/><stop offset=".55" stop-color="#4cc968"/><stop offset="1" stop-color="#1a4224"/></radialGradient><radialGradient id="lb"><stop stop-color="#468ceb"/><stop offset=".55" stop-color="#468ceb"/><stop offset="1" stop-color="#162e5a"/></radialGradient><filter id="b" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation=".6"/></filter></defs>
+<use href="#o" fill="#dedee0"/>
+<g clip-path="url(#c)"><use href="#o" fill="url(#g)" transform="translate(18.98 18.98) scale(0.84)" filter="url(#s)"/></g>
+<g fill="none" stroke="#808084"><circle cx="93.88" cy="32.5" r="1.91" stroke-width=".35"/><path d="m92.13 32.28 1.75-1.06 0 2.56 1.75-1.06" stroke-width=".35"/></g>
+<path d="m105.48 30.22v1.29m-.86 1.71v-1.71h1.71v1.71m10.78-3.32v1.29m-.86 1.71v-1.71h1.71v1.71" fill="none" stroke="#808084" stroke-width=".28"/>
+<g fill="#808084"><circle cx="105.48" cy="30.22" r=".41"/><circle cx="104.62" cy="33.22" r=".41"/><circle cx="106.33" cy="33.22" r=".41"/><circle cx="117.11" cy="29.9" r=".41"/><circle cx="116.25" cy="32.9" r=".41"/><circle cx="117.96" cy="32.9" r=".41"/></g>
+<circle cx="128.74" cy="32.46" r="1.04" fill="#808084"/>
+<path d="M128.74 30.57A1.89 1.89 0 0 1 130.62 32.46M128.74 29.55A2.91 2.91 0 0 1 131.65 32.46M128.74 28.53A3.93 3.93 0 0 1 132.67 32.46" fill="none" stroke="#808084" stroke-width=".35"/>
+<circle cx="140.33" cy="32.9" r="1.04" fill="#808084"/>
+<path d="M140.33 31.01A1.89 1.89 0 0 1 142.22 32.9M140.33 29.99A2.91 2.91 0 0 1 143.24 32.9M140.33 28.97A3.93 3.93 0 0 1 144.26 32.9" fill="none" stroke="#808084" stroke-width=".35"/>
+<path d="m107.51 30.93v-.36h.6v-1.65l-.58 .36v-.37l.6-.4h.46v2.06h.55v.36zm11.66-.06v-.34c.06-.14 .15-.27 .27-.4 .11-.13 .26-.27 .44-.41 .16-.14 .28-.26 .35-.34 .07-.09 .1-.18 .1-.27 0-.21-.1-.31-.31-.31-.11 0-.19 .03-.24 .08-.05 .06-.09 .14-.1 .25l-.49-.03c.03-.22 .11-.39 .25-.51 .14-.12 .33-.18 .57-.18 .26 0 .46 .06 .6 .18 .14 .12 .21 .29 .21 .5 0 .12-.02 .22-.06 .31-.05 .09-.11 .18-.18 .25-.07 .08-.14 .15-.23 .22-.08 .07-.17 .13-.25 .2-.08 .06-.15 .13-.21 .19-.07 .07-.12 .14-.15 .21h1.12v.4zm14.34-.06v-.36h.6v-1.65l-.58 .36v-.38l.61-.39h.45v2.06h.56v.36zm11.6 .5v-.34c.06-.13 .15-.27 .26-.4 .12-.13 .27-.27 .44-.41 .17-.14 .29-.25 .36-.34 .07-.09 .1-.18 .1-.26 0-.21-.11-.32-.32-.32-.1 0-.18 .03-.23 .08-.06 .06-.09 .14-.11 .25l-.48-.02c.02-.23 .11-.4 .25-.52 .14-.11 .33-.17 .57-.17 .26 0 .46 .06 .6 .18 .14 .11 .21 .28 .21 .5 0 .11-.02 .21-.07 .3-.04 .09-.1 .18-.17 .26-.07 .07-.15 .14-.23 .21-.09 .07-.17 .14-.25 .2-.08 .06-.15 .13-.22 .19-.06 .07-.11 .14-.14 .21h1.12v.4z" fill="#808084"/>
+<circle cx="93.88" cy="37.33" r="1.18" fill="#4cc968" opacity=".45" filter="url(#b)"/>
+<circle cx="93.88" cy="37.33" r=".79" fill="url(#lg)"/>
+<circle cx="105.48" cy="36.68" r="1.18" fill="#4cc968" opacity=".45" filter="url(#b)"/>
+<circle cx="105.48" cy="36.68" r=".79" fill="url(#lg)"/>
+<circle cx="117.11" cy="36.36" r="1.18" fill="#4cc968" opacity=".45" filter="url(#b)"/>
+<circle cx="117.11" cy="36.36" r=".79" fill="url(#lg)"/>
+<circle cx="128.74" cy="36.48" r="1.18" fill="#4cc968" opacity=".45" filter="url(#b)"/>
+<circle cx="128.74" cy="36.48" r=".79" fill="url(#lg)"/>
+<circle cx="140.33" cy="36.93" r="1.18" fill="#4cc968" opacity=".45" filter="url(#b)"/>
+<circle cx="140.33" cy="36.93" r=".79" fill="url(#lg)"/>
+<use href="#o" fill="none" stroke="#000" stroke-width="1.33"/>
+</svg>
